@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Crown of Eternity | Official Site — HC Presents</title>
+  <meta name="description" content="Official website for The Crown of Eternity, an upcoming mobile action game currently under development by HC Presents Publishers and Studios. Release targeted for March 2027." />
+  <meta name="keywords" content="The Crown of Eternity, HC Presents, HC Presents Publishers and Studios, mobile action game, M. Hruday Chandan, M. Stephen Paul, T. Tarak Ram, N. Amith Reddy" />
+  <meta name="author" content="HC Presents Publishers and Studios" />
+
+  <meta property="og:title" content="The Crown of Eternity — HC Presents" />
+  <meta property="og:description" content="An upcoming mobile action experience currently under development by HC Presents Publishers and Studios." />
+  <meta property="og:type" content="website" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "The Crown of Eternity",
+    "genre": ["Action", "Mobile Game"],
+    "gamePlatform": ["Android", "iOS", "Mobile"],
+    "publisher": {
+      "@type": "Organization",
+      "name": "HC Presents Publishers and Studios"
+    },
+    "author": [
+      { "@type": "Person", "name": "M. Hruday Chandan", "jobTitle": "Developer" },
+      { "@type": "Person", "name": "M. Stephen Paul", "jobTitle": "Co-Developer" },
+      { "@type": "Person", "name": "T. Tarak Ram", "jobTitle": "Narrative and Story Designer" },
+      { "@type": "Person", "name": "N. Amith Reddy", "jobTitle": "QA Tester" }
+    ],
+    "datePublished": "2027-03"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-primary: #07050d;
+      --bg-secondary: rgba(16, 11, 29, 0.78);
+      --bg-card: rgba(22, 16, 40, 0.75);
+      --accent-purple: #9333ea;
+      --accent-violet: #a855f7;
+      --accent-lavender: #d8b4fe;
+      --accent-magenta: #c026d3;
+      --text-main: #f8f7fc;
+      --text-muted: #b4acc8;
+      --border-subtle: rgba(168, 85, 247, 0.28);
+      --border-glow: rgba(192, 132, 252, 0.55);
+      --font-display: Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .purple-flow-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 0%, #160b2e 0%, #07050d 75%);
+    }
+
+    .flow-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(95px);
+      opacity: 0.45;
+      animation: flowDrift 16s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    .orb-1 {
+      width: 520px;
+      height: 520px;
+      background: radial-gradient(circle, #7e22ce, #4c1d95);
+      top: -120px;
+      left: -100px;
+      animation-duration: 18s;
+    }
+
+    .orb-2 {
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, #a855f7, #6b21a8);
+      top: 25%;
+      right: -160px;
+      animation-duration: 22s;
+      animation-delay: -4s;
+    }
+
+    .orb-3 {
+      width: 480px;
+      height: 480px;
+      background: radial-gradient(circle, #c026d3, #3b0764);
+      bottom: -140px;
+      left: 20%;
+      animation-duration: 20s;
+      animation-delay: -8s;
+    }
+
+    @keyframes flowDrift {
+      0% {
+        transform: translate(0px, 0px) scale(1);
+      }
+      50% {
+        transform: translate(55px, -40px) scale(1.12);
+      }
+      100% {
+        transform: translate(-45px, 50px) scale(0.95);
+      }
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(7, 5, 13, 0.78);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .studio-brand {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: var(--accent-lavender);
+      text-decoration: none;
+      text-transform: uppercase;
+      text-shadow: 0 0 18px rgba(168, 85, 247, 0.45);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-lavender);
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 7rem 1.5rem 4rem;
+      position: relative;
+    }
+
+    .hero-content {
+      max-width: 820px;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.45rem 1.1rem;
+      border-radius: 999px;
+      background: rgba(147, 51, 234, 0.16);
+      border: 1px solid var(--border-subtle);
+      color: var(--accent-lavender);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 0 20px rgba(147, 51, 234, 0.2);
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--accent-violet);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--accent-violet);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      50% { transform: scale(1.25); opacity: 1; }
+      100% { transform: scale(0.95); opacity: 0.7; }
+    }
+
+    .studio-subtitle {
+      font-size: 0.95rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--accent-lavender);
+      opacity: 0.85;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 6vw, 4.4rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: 2px;
+      margin-bottom: 1.25rem;
+      background: linear-gradient(180deg, #ffffff 25%, #d8b4fe 75%, #a855f7 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 6px 24px rgba(147, 51, 234, 0.35));
+    }
+
+    .hero-description {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 640px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      background: linear-gradient(135deg, var(--accent-violet), var(--accent-purple), #6d28d9);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.95rem 2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      border: 1px solid rgba(216, 180, 254, 0.35);
+      box-shadow: 0 8px 28px rgba(147, 51, 234, 0.42);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.12);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 34px rgba(168, 85, 247, 0.6);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(22, 16, 40, 0.65);
+      backdrop-filter: blur(8px);
+      color: var(--text-main);
+      border: 1px solid var(--border-subtle);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 0.95rem 1.8rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--border-glow);
+      background: rgba(147, 51, 234, 0.16);
+    }
+
+    section {
+      padding: 5rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+
+    .section-tag {
+      color: var(--accent-violet);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .dev-section {
+      background-color: var(--bg-secondary);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .dev-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .dev-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 1.75rem;
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .dev-card:hover {
+      border-color: var(--border-glow);
+      transform: translateY(-4px);
+      box-shadow: 0 10px 28px rgba(126, 34, 206, 0.25);
+    }
+
+    .dev-card h3 {
+      font-size: 1.1rem;
+      color: var(--accent-lavender);
+      margin-bottom: 0.6rem;
+    }
+
+    .dev-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .progress-wrapper {
+      max-width: 720px;
+      margin: 3rem auto 0;
+      background: var(--bg-card);
+      backdrop-filter: blur(10px);
+      padding: 1.5rem;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent-lavender);
+      margin-bottom: 0.75rem;
+    }
+
+    .progress-bar-bg {
+      width: 100%;
+      height: 10px;
+      background: rgba(7, 5, 13, 0.85);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid rgba(168, 85, 247, 0.2);
+    }
+
+    .progress-bar-fill {
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(90deg, #6d28d9, var(--accent-violet), var(--accent-lavender));
+      border-radius: 999px;
+      box-shadow: 0 0 14px rgba(168, 85, 247, 0.7);
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .team-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .team-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--accent-violet), var(--accent-lavender), transparent);
+    }
+
+    .team-card:hover {
+      border-color: var(--border-glow);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px rgba(126, 34, 206, 0.28);
+    }
+
+    .avatar-monogram {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 1.25rem;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(168, 85, 247, 0.28), rgba(76, 29, 149, 0.25));
+      border: 1px solid var(--border-glow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--accent-lavender);
+      box-shadow: 0 0 18px rgba(147, 51, 234, 0.25);
+    }
+
+    .team-role {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--accent-violet);
+      margin-bottom: 0.4rem;
+    }
+
+    .team-name {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    footer {
+      background: rgba(5, 3, 10, 0.92);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-subtle);
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+
+    .footer-studio {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--accent-lavender);
+      letter-spacing: 2px;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-tagline {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-links {
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-links a {
+      color: var(--accent-violet);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-lavender);
+      text-decoration: underline;
+    }
+
+    .copyright {
+      font-size: 0.8rem;
+      color: #7c7494;
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        display: none;
+      }
+      .cta-group {
+        flex-direction: column;
+      }
+      .btn-primary, .btn-secondary {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="purple-flow-bg" aria-hidden="true">
+    <div class="flow-orb orb-1"></div>
+    <div class="flow-orb orb-2"></div>
+    <div class="flow-orb orb-3"></div>
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="studio-brand">HC Presents</a>
+      <ul class="nav-links">
+        <li><a href="#about">Overview</a></li>
+        <li><a href="#development">Development</a></li>
+        <li><a href="#team">Team</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section id="about" class="hero">
+    <div class="hero-content">
+      <div class="status-badge">
+        <span class="pulse-dot"></span>
+        Currently Under Development
+      </div>
+      <p class="studio-subtitle">HC Presents Publishers and Studios</p>
+      <h1>The Crown of Eternity</h1>
+      <p class="hero-description">
+        An upcoming mobile action experience forged with intense combat, rich storytelling, and precision gameplay. Prepare to claim the throne.
+      </p>
+      <div class="cta-group">
+        <a href="https://youtube.com/shorts/usPX2G4PlCs?si=gHbzbzQ0o82UP8C2" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+          Watch Official Video
+        </a>
+        <a href="#team" class="btn-secondary">Meet the Creators</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="development" class="dev-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Production Pipeline</span>
+        <h2 class="section-title">Development Status</h2>
+      </div>
+
+      <div class="dev-grid">
+        <div class="dev-card">
+          <h3>Platform &amp; Genre</h3>
+          <p>Built exclusively for mobile devices as a high-intensity action title designed for smooth controls and responsive combat.</p>
+        </div>
+        <div class="dev-card">
+          <h3>World &amp; Narrative</h3>
+          <p>Original lore, character arcs, and high-stakes conflicts crafted to immerse players in a dark, unforgiving realm.</p>
+        </div>
+        <div class="dev-card">
+          <h3>Quality Assurance</h3>
+          <p>Active internal playtesting, combat balancing, and performance optimization underway ahead of launch.</p>
+        </div>
+      </div>
+
+      <div class="progress-wrapper">
+        <div class="progress-header">
+          <span>Active Development Build</span>
+          <span>Target Launch: March 2027</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">HC Presents Publishers and Studios</span>
+        <h2 class="section-title">Development Team</h2>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="avatar-monogram">HC</div>
+          <div class="team-role">Developer</div>
+          <div class="team-name">M. Hruday Chandan</div>
+        </div>
+
+        <div class="team-card">
+          <div class="avatar-monogram">SP</div>
+          <div class="team-role">Co-Developer</div>
+          <div class="team-name">M. Stephen Paul</div>
+        </div>
+
+        <div class="team-card">
+          <div class="avatar-monogram">TR</div>
+          <div class="team-role">Narrative &amp; Story Designer</div>
+          <div class="team-name">T. Tarak Ram</div>
+        </div>
+
+        <div class="team-card">
+          <div class="avatar-monogram">AR</div>
+          <div class="team-role">QA Tester</div>
+          <div class="team-name">N. Amith Reddy</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-studio">HC Presents Publishers and Studios</div>
+      <p class="footer-tagline">Official Game Portal — Under Active Development</p>
+      <div class="footer-links">
+        <a href="https://youtube.com/shorts/usPX2G4PlCs?si=gHbzbzQ0o82UP8C2" target="_blank" rel="noopener noreferrer">
+          Watch Official Video on YouTube &rarr;
+        </a>
+      </div>
+      <p class="copyright">&copy; 2026 HC Presents Publishers and Studios. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
